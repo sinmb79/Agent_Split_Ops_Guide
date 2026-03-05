@@ -1,0 +1,6 @@
+{
+  "bindings": [
+    {"agentId": "main", "match": {"channel": "telegram", "accountId": "default"}},
+    {"agentId": "kr-trader", "match": {"channel": "telegram", "accountId": "kr-trader"}}
+  ]
+}
